@@ -3,22 +3,24 @@
 ## Introducción
 
 ## Materiales
-* 2 Servos MG90S
+* 2 Servos S3003
 * rueda loca
 * Arduino UNO
 * Placa eléctrica
 * LED funcionamiento
 * Sensor ultrasónico
-* Sensor pulsador
-* Tornillos autorroscantes
+* Conmutador Deslizante
+* Tornillos 
 * Junta tórica
+* Resistencias
 
-## Diseño e impresión 3D
-* Base servos
-* Cuerpo
-* Ruedas
-*
+## Mecánica
+Para el desarrollo de las piezas mecánicas se utilizara el software freecad.
 
 ## Electrónica
 
 ## Programación
+
+## Diseño Final
+
+## Referencias y piezas externas 
