@@ -15,7 +15,12 @@
 * Resistencias
 
 ## Mecánica
-Para el desarrollo de las piezas mecánicas se utilizara el software freecad.
+Para el desarrollo de las piezas mecánicas impresas en 3D, se utilizara el software freecad.
+Algunos de estos modelos funcionan como referencias para el diseños de otras piezas, por lo que no se incluyen en la impresión 3D
+
+Modelos de Referencia
+
+Motor: ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20STL/Futaba3003.stl)
 
 ## Electrónica
 
