@@ -20,9 +20,9 @@ Algunos de estos modelos funcionan como referencias para el diseños de otras pi
 
 Modelos de Referencia
 
-* Motor:
-* Sensor:
-* Fuente de alimentación:
+* Motor:![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_motor.png)
+* Sensor:![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_sensor.png)
+* Fuente de alimentación:![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_power_bank.png)
 
 ## Electrónica
 
