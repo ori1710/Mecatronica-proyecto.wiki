@@ -20,9 +20,9 @@ Algunos de estos modelos funcionan como referencias para el diseños de otras pi
 
 Modelos de Referencia
 
-Motor:
-Sensor:
-Fuente de alimentación:
+* Motor:
+* Sensor:
+* Fuente de alimentación:
 
 ## Electrónica
 
