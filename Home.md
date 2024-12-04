@@ -25,8 +25,9 @@ Para el desarrollo de las piezas mecánicas impresas en 3D, se utilizara el soft
 Algunos de estos modelos funcionan como referencias para el diseños de otras piezas, por lo que no se incluyen en la impresión 3D
 
 ### Modelos de Referencia
+Primero tenemos los modelos que utilizamos como referencia para poder diseñar nuestras piezas.
 
-* Motor:
+* [Motor](http://www.iearobotics.com/wiki/index.php?title=Freecad:_Futaba_3003):
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_motor.png)
 
