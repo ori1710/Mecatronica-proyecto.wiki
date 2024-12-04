@@ -40,7 +40,7 @@ Modelos de Referencia
 
 * Esquema electrónico 
 
-![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/Schematic_view.pdf)
+![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/Schematic_view_page-0001.jpg)
 
 ## Programación
 
