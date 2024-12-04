@@ -7,16 +7,17 @@
 
 
 ## Materiales
-* 2 Servos S3003
-* rueda loca
-* Arduino UNO
-* Placa eléctrica
-* LED funcionamiento
-* Sensor ultrasónico
-* Conmutador Deslizante
-* Tornillos 
-* Junta tórica
-* Resistencias
+
+|Material|Descrpición|Cantidad|Precio Unitario|Total|
+|Servos S3003||2|5.75 EUR|11.5 EUR|
+|Rueda Loca||1|3.30 EUR|3.30 EUR|
+|Ardiono UNO R3||1|||
+|Protoboard||1|||
+|sensor Ultrsónico||1|3.04 EUR|3.04 EUR|
+|Switch On/Off||1|||
+|LED||1|||
+|Resistencias Xohms||4|||
+|Junta Tórica||2|||
 
 ## Mecánica
 Para el desarrollo de las piezas mecánicas impresas en 3D, se utilizara el software freecad.
