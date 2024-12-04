@@ -41,6 +41,25 @@ Primero tenemos los modelos que utilizamos como referencia para poder diseñar n
 
 ### Piezas a imprimir
 
+A continuación tenemos las piezas que fueron diseñadas para este proyecto y que realizamos con impresión 3D
+
+*[Base](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD/base%20servos%203003.FCStd)
+
+![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/im%C3%A1gen_base.png)
+
+*[Tapa]https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD/tapa%20arduino.FCStd
+
+![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_tapa.png)
+
+*[Rueda](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD/Rueda.FCStd)
+
+![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_rueda.png)
+
+*[Soporte del Sensor](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD/soporte-HC-SR04.FCStd)
+
+![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_soporte_sensor.png)
+
+
 ## Electrónica
 
 * Bosquejo en TinkerCAD
