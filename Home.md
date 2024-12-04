@@ -12,17 +12,18 @@ lo primero que había que hacer era unir los servos para tener estabilidad por l
 
 ## Materiales
 
-|Material|Descrpición|Cantidad|Precio Unitario|Total|
-|--------|--------|--------|--------|--------|
-|[Servos S3003](https://tienda.bricogeek.com/motores/118-servomotor-de-rotacion-continua-s3003-360-grados.html?_gl=1*wpo0ib*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAmMC6BhA6EiwAdN5iLUenqyrLDqoyLPSXYJe74JaP-sxBFcWkOzfVCw8dTVSFwmqRdz2SRBoC3bQQAvD_BwE)||2|5.75 EUR|11.5 EUR|
-|Rueda Loca||1|3.30 EUR|3.30 EUR|
-|Ardiono UNO R3||1|||
-|Protoboard||1|||
-|sensor Ultrsónico||1|3.04 EUR|3.04 EUR|
-|Switch On/Off||1|||
-|LED||1|||
-|Resistencias Xohms||4|||
-|Junta Tórica||2|||
+| **Material**            | **Descripción**                                                                                                                                                                                                                                         | **Cantidad** | **Precio Unitario** | **Total**  |
+|--------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|----------------------|------------|
+| [**Servos S3003**](https://tienda.bricogeek.com/motores/118-servomotor-de-rotacion-continua-s3003-360-grados.html?_gl=1*wpo0ib*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAmMC6BhA6EiwAdN5iLUenqyrLDqoyLPSXYJe74JaP-sxBFcWkOzfVCw8dTVSFwmqRdz2SRBoC3bQQAvD_BwE) | Servomotores de rotación continua con capacidad para girar 360 grados. Se utilizan para controlar el movimiento de las ruedas del robot y proporcionar un desplazamiento preciso y suave.                                                    | 2            | 5.75 EUR            | 11.5 EUR   |
+| **Rueda Loca**          | Componente utilizado como punto de apoyo adicional para equilibrar el robot. Permite una movilidad estable y sin fricción excesiva en combinación con las ruedas principales impulsadas por los servos.                                              | 1            | 3.30 EUR            | 3.30 EUR   |
+| **Arduino UNO R3**      | Microcontrolador que actúa como el cerebro del robot, gestionando las señales enviadas por los sensores y controlando los actuadores como los servos y LEDs.                                                                                            | 1            | N/A                  | N/A        |
+| **Protoboard**          | Plataforma para montar y conectar los circuitos electrónicos de forma temporal y sin necesidad de soldadura. Permite realizar pruebas y modificaciones rápidas durante el desarrollo.                                                                  | 1            | N/A                  | N/A        |
+| **Sensor Ultrasonico**  | Sensor HC-SR04 utilizado para medir distancias. Emite ondas ultrasónicas y detecta los reflejos para calcular la distancia a un objeto, lo que permite al robot evitar obstáculos.                                                                      | 1            | 3.04 EUR            | 3.04 EUR   |
+| **Switch On/Off**       | Interruptor mecánico utilizado para encender y apagar el sistema de manera segura y práctica.                                                                                                                   | 1            | N/A                  | N/A        |
+| **LED**                 | Diodo emisor de luz utilizado como indicador visual en el proyecto, señalando el estado del sistema o proporcionando retroalimentación durante su funcionamiento.                                                | 1            | N/A                  | N/A        |
+| **Resistencias Xohms**  | Componentes electrónicos que limitan la corriente eléctrica, protegiendo otros elementos del circuito. Se utilizan para ajustar el voltaje y la corriente en el sistema.                                         | 4            | N/A                  | N/A        |
+| **Junta Tórica**        | Aros de goma utilizados en los servos o piezas mecánicas como elemento de sujeción o para proporcionar un ajuste más firme y estable.                                                                           | 2            | N/A                  | N/A        |
+
 
 ## Mecánica
 Para el desarrollo de las piezas mecánicas impresas en 3D, se utilizara el software freecad.
