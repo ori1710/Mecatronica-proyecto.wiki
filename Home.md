@@ -2,15 +2,14 @@
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/ensamble.png)
 
-## Introducción
+## Ideas
 
-
-
+Partimos buscando robots educativos en la web cuando nos topamos con el robot [Robin](https://www.fundacionayesa.org/robotica-educativa/), que destacó por su enfoque en la enseñanza y su diseño accesible para principiantes. A partir de esta inspiración, nos propusimos desarrollar un robot similar. A partir de esta idea principal, comenzamos
 ## Materiales
 
 |Material|Descrpición|Cantidad|Precio Unitario|Total|
 |--------|--------|--------|--------|--------|
-|Servos S3003||2|5.75 EUR|11.5 EUR|
+|[Servos S3003](https://tienda.bricogeek.com/motores/118-servomotor-de-rotacion-continua-s3003-360-grados.html?_gl=1*wpo0ib*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAmMC6BhA6EiwAdN5iLUenqyrLDqoyLPSXYJe74JaP-sxBFcWkOzfVCw8dTVSFwmqRdz2SRBoC3bQQAvD_BwE)||2|5.75 EUR|11.5 EUR|
 |Rueda Loca||1|3.30 EUR|3.30 EUR|
 |Ardiono UNO R3||1|||
 |Protoboard||1|||
