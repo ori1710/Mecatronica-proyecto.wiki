@@ -9,6 +9,7 @@
 ## Materiales
 
 |Material|Descrpición|Cantidad|Precio Unitario|Total|
+|--------|--------|--------|--------|--------|
 |Servos S3003||2|5.75 EUR|11.5 EUR|
 |Rueda Loca||1|3.30 EUR|3.30 EUR|
 |Ardiono UNO R3||1|||
