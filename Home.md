@@ -48,6 +48,7 @@ Algunos de estos modelos funcionan como referencias para el diseños de otras pi
 
 ## Programación
 
+## Problemas
+
 ## Diseño Final
 
-## Referencias y piezas externas 
