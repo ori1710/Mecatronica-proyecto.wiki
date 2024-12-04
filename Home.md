@@ -1,5 +1,7 @@
 # Robot Educativo Roombot
 
+![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/ensamble.png)
+
 ## Introducción
 
 
