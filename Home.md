@@ -1,6 +1,8 @@
-# Robot Educativo (nombre pendiente)
+# Robot Educativo Roombot
 
 ## Introducción
+
+
 
 ## Materiales
 * 2 Servos S3003
@@ -18,7 +20,7 @@
 Para el desarrollo de las piezas mecánicas impresas en 3D, se utilizara el software freecad.
 Algunos de estos modelos funcionan como referencias para el diseños de otras piezas, por lo que no se incluyen en la impresión 3D
 
-Modelos de Referencia
+### Modelos de Referencia
 
 * Motor:
 
@@ -32,13 +34,15 @@ Modelos de Referencia
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_power_bank.png)
 
+### Piezas a imprimir
+
 ## Electrónica
 
 * Bosquejo en TinkerCAD
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/Plate_design.png)
 
-* Esquema electrónico 
+* [Esquema Electrónico](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/Schematic_view.pdf)
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/Schematic_view_page-0001.jpg)
 
