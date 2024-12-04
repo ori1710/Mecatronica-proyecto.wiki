@@ -62,13 +62,22 @@ A continuación tenemos las piezas que fueron diseñadas para este proyecto y qu
 
 ## Electrónica
 
-* Bosquejo en TinkerCAD
+## Electrónica
 
-![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/Plate_design.png)
+En esta sección se presentan los elementos relacionados con el diseño electrónico del proyecto. Incluye tanto el bosquejo realizado en TinkerCAD como el esquema electrónico detallado, los cuales proporcionan una visión clara de la configuración y las conexiones utilizadas.
 
-* [Esquema Electrónico](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/Schematic_view.pdf)
+* **Bosquejo en TinkerCAD**  
+  El bosquejo desarrollado en TinkerCAD ilustra la disposición física de los componentes electrónicos. Este diseño inicial permite visualizar cómo se integran las distintas partes en el proyecto.  
 
-![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/Schematic_view_page-0001.jpg)
+  ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/Plate_design.png)
+
+* **Esquema Electrónico**  
+  El esquema electrónico muestra el circuito en detalle, destacando las conexiones y los componentes esenciales. Puedes acceder al esquema en formato PDF en el siguiente enlace:  
+  [Esquema Electrónico](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/Schematic_view.pdf)
+
+  Además, a continuación, se incluye una imagen del esquema:  
+
+  ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/Schematic_view_page-0001.jpg)
 
 ## Programación
 
