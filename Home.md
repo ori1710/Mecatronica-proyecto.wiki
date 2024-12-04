@@ -34,6 +34,14 @@ Modelos de Referencia
 
 ## Electrónica
 
+* Bosquejo en TinkerCAD
+
+![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/Plate_design.png)
+
+* Esquema electrónico 
+
+![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/Schematic_view.pdf)
+
 ## Programación
 
 ## Diseño Final
