@@ -68,8 +68,6 @@ A continuación tenemos las piezas que fueron diseñadas para este proyecto y qu
 
 ## Electrónica
 
-## Electrónica
-
 En esta sección se presentan los elementos relacionados con el diseño electrónico del proyecto. Incluye tanto el bosquejo realizado en TinkerCAD como el esquema electrónico detallado, los cuales proporcionan una visión clara de la configuración y las conexiones utilizadas.
 
 * **Bosquejo en TinkerCAD**  
