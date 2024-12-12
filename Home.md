@@ -53,6 +53,8 @@ A continuación tenemos las piezas que fueron diseñadas para este proyecto y qu
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/im%C3%A1gen_base.png)
 
+![DIBUJO 2D base servos 3003](https://github.com/user-attachments/assets/7589dfb7-e141-4c71-810b-2b48779528f8)
+
 * [Tapa](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD/tapa%20arduino.FCStd)
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_tapa.png)
@@ -65,6 +67,7 @@ A continuación tenemos las piezas que fueron diseñadas para este proyecto y qu
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_soporte_sensor.png)
 
+![DIBUJO 2D soporte-HC-SR04](https://github.com/user-attachments/assets/5ec2b740-3ef4-4f59-8b90-f6d1d296d582)
 
 ## Electrónica
 
