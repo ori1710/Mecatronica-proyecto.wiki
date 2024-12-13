@@ -92,3 +92,5 @@ En esta sección se presentan los elementos relacionados con el diseño electró
 
 ## Diseño Final
 
+![MODELO DEL ROBOT 2](https://github.com/user-attachments/assets/0e75724a-76b4-47cd-a807-6f6c89d32507)
+
