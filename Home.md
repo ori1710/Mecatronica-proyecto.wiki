@@ -59,6 +59,8 @@ A continuación tenemos las piezas que fueron diseñadas para este proyecto y qu
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_tapa.png)
 
+![DIBUJO 2D tapa arduino](https://github.com/user-attachments/assets/4b241a96-5186-4ec3-a426-f9f60d9bd656)
+
 * [Rueda](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD/Rueda.FCStd)
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_rueda.png)
