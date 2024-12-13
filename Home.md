@@ -65,6 +65,8 @@ A continuación tenemos las piezas que fueron diseñadas para este proyecto y qu
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_rueda.png)
 
+![DIBUJO 2D Rueda](https://github.com/user-attachments/assets/492703af-436f-456f-83ad-865687ea5cc5)
+
 * [Soporte del Sensor](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD/soporte-HC-SR04.FCStd)
 
 ![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_soporte_sensor.png)
