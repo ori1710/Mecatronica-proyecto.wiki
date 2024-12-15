@@ -154,6 +154,9 @@ Este es el código del proyecto de Mecatrónica. Haz clic en el siguiente enlace
 
 ## Diseño Final
 
+Mecánica:
+
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/0e75724a-76b4-47cd-a807-6f6c89d32507" alt="MODELO DEL ROBOT 2" width="700"/>
 </div>
