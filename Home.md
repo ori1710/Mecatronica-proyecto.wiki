@@ -1,7 +1,7 @@
 # Robot Educativo RoomPig
 
 <div align="center">
-  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/ensamble.png" alt="ROBOT PRINCIPAL" width="300"/>
+  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/ensamble.png" alt="ROBOT PRINCIPAL" width="500"/>
 <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/Cerdito.jpg" alt="ROBOT PRINCIPAL" width="300"/>
 </div>
 
