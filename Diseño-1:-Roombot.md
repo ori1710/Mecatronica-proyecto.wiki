@@ -57,3 +57,27 @@ A continuación tenemos las piezas que fueron diseñadas para este proyecto y qu
 </div>
 
 ## Problemas
+
+Durante el desarrollo de nuestro proyecto, enfrentamos una serie de problemas que afectaron tanto la fabricación como el ensamblaje del robot. A continuación, detallamos los tres principales problemas que surgieron y cómo influyeron en el proceso:
+
+
+#### **1. Fragilidad de las Piezas**
+Uno de los problemas más recurrentes fue que las piezas del robot se rompían con facilidad. Esto ocurrió porque algunas de las partes fueron diseñadas con paredes y estructuras demasiado delgadas, lo que las hacía vulnerables a fracturas durante el ensamblaje o el uso. Esto nos llevaría a rediseñar ciertas piezas, aumentando su grosor.
+
+<div align="center">
+  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/im%C3%A1gen_problema_base_rota.jpg" alt="BASE ROTA" width="370"/>
+</div>
+
+#### **2. Componentes que No Cabían**
+Otro problema significativo fue la falta de espacio interno para los componentes electrónicos y mecánicos. Durante la fase de diseño, subestimamos el tamaño real de algunos elementos, lo que resultó en que no encajaran correctamente dentro de la estructura del robot. Para solucionarlo, tendríamos que realizar ajustes en el diseño CAD, ampliando el espacio interno y reorganizando la distribución de los componentes.
+
+<div align="center">
+  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/im%C3%A1gen_problema_motores_espacio.jpg" alt="MOTORES ESPACIO" width="370"/>
+</div>
+
+#### **3. Desajustes en los Agujeros de Ensamblaje**
+Finalmente, enfrentamos problemas al intentar ensamblar las piezas utilizando tornillos, ya que los agujeros diseñados no encajaban con precisión entre las piezas. Esto dificultó el montaje y requeriría realizar modificaciones manuales, como perforar nuevamente algunos agujeros o ajustar las medidas de las piezas.
+
+<div align="center">
+  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/im%C3%A1gen_problema_agujeros.jpg" alt="AGUJEROS" width="370"/>
+</div>
