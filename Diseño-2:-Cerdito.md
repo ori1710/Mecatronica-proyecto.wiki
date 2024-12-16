@@ -5,5 +5,20 @@ Mecánica:
 * [Patas Traseras](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/PatasTraseras.FCStd)
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/0e75724a-76b4-47cd-a807-6f6c89d32507" alt="MODELO DEL ROBOT 2" width="700"/>
+  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/MODELO%20DEL%20ROBOT%202.png" alt="MODELO DEL ROBOT 2" width="700"/>
 </div>
+
+## Problemas
+
+Durante el desarrollo de nuestro proyecto, enfrentamos varios problemas técnicos que afectaron el desempeño del robot. A continuación, se detallan los dos principales problemas que surgieron y cómo impactaron en el funcionamiento:
+
+
+### **1. Ruedas Improvisadas y Baja Adherencia**
+Un problema importante fue que las ruedas del robot estaban hechas a mano utilizando materiales improvisados, como cinta de carrocero. Esto ocasionó que las ruedas tuvieran muy poca adherencia en superficies resbaladizas, lo que hacía que el robot deslizara en lugar de avanzar correctamente. Este inconveniente limitó significativamente el desempeño del robot en ciertos entornos, lo que obligaría a buscar materiales con mejor tracción o considerar el rediseño de las ruedas con una estructura más adecuada.
+
+<div align="center">
+  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/im%C3%A1gen_problema_ruedas.jpg" alt="Ruedas" width="700"/>
+</div>
+
+### **2. Motores con Baja Potencia**
+Otro problema crítico fue la limitada potencia de los motores utilizados para las ruedas. Estos motores no generaban suficiente fuerza para mover el robot de manera eficiente. Este problema impactó directamente en la capacidad de maniobra del robot y llevaría a considerar el reemplazo de los motores por otros más potentes o buscar maneras de optimizar la relación peso-potencia del diseño general.
