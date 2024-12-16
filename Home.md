@@ -96,17 +96,14 @@ En esta sección se presentan los elementos relacionados con el diseño electró
   El bosquejo desarrollado en TinkerCAD ilustra la disposición física de los componentes electrónicos. Este diseño inicial permite visualizar cómo se integran las distintas partes en el proyecto.  
 
 <div align="center">
-  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/plate_design.png" alt="Bosquejo en TinkerCAD" width="800"/>
+  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/modelo.png" alt="Bosquejo en TinkerCAD" width="800"/>
 </div>
 
 * **Esquema Electrónico**  
-  El esquema electrónico muestra el circuito en detalle, destacando las conexiones y los componentes esenciales. Puedes acceder al esquema en formato PDF en el siguiente enlace:  
-  [Esquema Electrónico](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/modelo.pdf)
-
-  Además, a continuación, se incluye una imagen del esquema:  
+  El esquema electrónico muestra el circuito en detalle, destacando las conexiones y los componentes esenciales.
 
 <div align="center">
-  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/Schematic_view_page-0001.jpg" alt="Esquema Electrónico" width="800"/>
+  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Design/plate_design.pdf" alt="Esquema Electrónico" width="800"/>
 </div>
 
 ## Programación
