@@ -1,3 +1,5 @@
+Este fue nuesta primera idea que llevamos a cabo, donde solo pudimos llegar a la fase de montaje. Para hacer este diseño, nos inspiramos en el robot educativo [Robin](https://www.fundacionayesa.org/robotica-educativa/). 
+
 ## Mecánica
 Para el desarrollo de las piezas mecánicas impresas en 3D, se utilizara el software freecad.
 Algunos de estos modelos funcionan como referencias para el diseños de otras piezas, por lo que no se incluyen en la impresión 3D
