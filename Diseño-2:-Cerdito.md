@@ -36,3 +36,6 @@ Un problema importante fue que las ruedas del robot estaban hechas a mano utiliz
 
 ### **2. Motores con Baja Potencia**
 Otro problema crítico fue la limitada potencia de los motores utilizados para las ruedas. Estos motores no generaban suficiente fuerza para mover el robot de manera eficiente. Este problema impactó directamente en la capacidad de maniobra del robot y llevaría a considerar el reemplazo de los motores por otros más potentes o buscar maneras de optimizar la relación peso-potencia del diseño general.
+
+### **3. Las ruedas se salian con facilidad**
+Un problema que se tuvo era que al andar, se salia el motor que hacia que la rueda se saliese, ya que al estar con hecho con cartón no se podían atornillar a este, haciendo que se saliera con facilidad. La solución fue poner una pared a presión entre ambos motores para mantenerlos fijos.
