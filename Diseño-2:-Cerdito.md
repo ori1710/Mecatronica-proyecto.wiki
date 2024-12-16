@@ -10,10 +10,13 @@ https://github.com/user-attachments/assets/7fc83f5a-2ad1-474a-a9bc-63c832d67a53
 ## Mecánica
 
 * [Cabeza](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/Cabeza.FCStd)
+![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/Planos_Cabeza.png)
 * [Cuerpo](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/Cuerpo.FCStd)
+![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/Planos_cuerpo.png)
 * [Patas Delanteras](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/PatasDelanteras.FCStd)
+https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/Planos_patas_delanteras.png
 * [Patas Traseras](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/PatasTraseras.FCStd)
-
+![](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/Planos_Patas_Traseras.png)
 <div align="center">
   <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/MODELO%20DEL%20ROBOT%202.png" alt="MODELO DEL ROBOT 2" width="700"/>
 </div>
