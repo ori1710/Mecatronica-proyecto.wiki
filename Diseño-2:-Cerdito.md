@@ -28,7 +28,7 @@ Durante el desarrollo de nuestro proyecto, enfrentamos varios problemas técnico
 
 
 ### **1. Ruedas Improvisadas y Baja Adherencia**
-Un problema importante fue que las ruedas del robot estaban hechas a mano utilizando materiales improvisados, como cinta de carrocero. Esto ocasionó que las ruedas tuvieran muy poca adherencia en superficies resbaladizas, lo que hacía que el robot deslizara en lugar de avanzar correctamente. Este inconveniente limitó significativamente el desempeño del robot en ciertos entornos, lo que obligaría a buscar materiales con mejor tracción o considerar el rediseño de las ruedas con una estructura más adecuada.
+Un problema importante fue que las ruedas del robot estaban hechas a mano utilizando materiales reutilizados, como cinta de carrocero. Esto ocasionó que las ruedas tuvieran muy poca adherencia en superficies resbaladizas, lo que hacía que el robot deslizara en lugar de avanzar correctamente. Este inconveniente limitó significativamente el desempeño del robot en ciertos entornos, lo que obligaría a buscar materiales con mejor tracción o considerar el rediseño de las ruedas con una estructura más adecuada.
 
 <div align="center">
   <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/im%C3%A1gen_problema_ruedas.jpg" alt="Ruedas" width="700"/>
