@@ -7,11 +7,21 @@
 
 ## Ideas
 
-Partimos buscando robots educativos en la web cuando nos topamos con el robot [Robin](https://www.fundacionayesa.org/robotica-educativa/), que destacó por su enfoque en la enseñanza y su diseño accesible para principiantes. A partir de esta inspiración, nos propusimos desarrollar un robot similar. A partir de esta idea principal, comenzamos con una lluvia de ideas para la construcción de secciones del robot.
-
-lo primero que había que hacer era unir los servos para tener estabilidad por lo que se optó por la idea de utilizar dos piezas con tornillos para unir los servo motores.
+Partimos buscando robots educativos en la web cuando nos topamos con el robot [Robin](https://www.fundacionayesa.org/robotica-educativa/), que destacó por su enfoque en la enseñanza y su diseño accesible para principiantes. A partir de esta inspiración, nos propusimos desarrollar un robot similar.
 
 <div align="center">
-  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/union_servos_v1.png" alt="CROQUIS" width="500"/>
+  <img src="https://github.com/user-attachments/assets/ebba0e6d-bba0-4371-9dd1-fb0637a04c00" alt="ROBIN" width="400"/>
+</div>
+
+## Proceso de Diseño y Construcción
+
+Comenzamos con una **lluvia de ideas** para definir las secciones principales del robot y abordar los desafíos técnicos de su estructura y ensamblaje. El primer paso crítico fue lograr una base estable para los servomotores, ya que estos son fundamentales para el movimiento del robot. 
+
+Para garantizar estabilidad y solidez en el montaje:
+- Optamos por **unir los servomotores mediante dos piezas diseñadas específicamente** para alojarlos de forma segura.  
+- Estas piezas se fijarían utilizando **tornillos**, lo que permitiría un ensamblaje firme y preciso, asegurando que los motores se mantuvieran alineados y evitaran desajustes durante el funcionamiento del robot.
+
+<div align="center">
+  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/union_servos_v1.png" alt="CROQUIS" width="400"/>
 </div>
 
