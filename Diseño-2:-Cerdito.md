@@ -1,11 +1,14 @@
 <p align="center" width="50%">
     <img width="100%" src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/Cerdito.jpg">
 </p>
+
 Para este segundo diseño nos hemos inspirado en el robot [Otto](https://es.ottodiy.com/), pero al ir haciendolo, como esta hecho a carton, se veia muy simple, asi que hemos ampliado el diseño y hemos hecho un cerdito, pudiendo asi disimular los componentes.
+
 
 https://github.com/user-attachments/assets/7fc83f5a-2ad1-474a-a9bc-63c832d67a53
 
-Mecánica:
+## Mecánica
+
 * [Cabeza](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/Cabeza.FCStd)
 * [Cuerpo](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/Cuerpo.FCStd)
 * [Patas Delanteras](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/PatasDelanteras.FCStd)
