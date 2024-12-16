@@ -25,5 +25,6 @@ Para garantizar estabilidad y solidez en el montaje:
   <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/union_servos_v1.png" alt="CROQUIS" width="400"/>
 </div>
 
-- Tras esto decidimos generar una única pieza para la unión de los servomotores, y utilizar esta como base para la construcción de todo el robot. 
+- Tras esto decidimos generar una única pieza para la unión de los servomotores para facilitar la mecánica, y utilizar esta como base para la construcción de todo el robot. 
+- A partir de esta pieza inicial se generaron las demás piezas.
 
