@@ -7,7 +7,7 @@
 
 ## Ideas
 
-Partimos buscando robots educativos en la web cuando nos topamos con el robot [Robin](https://www.fundacionayesa.org/robotica-educativa/), que destacó por su enfoque en la enseñanza y su diseño accesible para principiantes. A partir de esta inspiración, nos propusimos desarrollar un robot similar.
+Nuestra idea principal era hacer un robot que se moviera y que fuera educativo, asi que buscando por internet nos hemos encontrado con varios, siendo uno de ellos el robot [Robin](https://www.fundacionayesa.org/robotica-educativa/), que destacó por su enfoque en la enseñanza y su diseño accesible para principiantes. Tambien nos hemos encontrado con el robot de Otto, que a su vez tiene un diseño muy sencillo y maleable. A partir de estas inspiraciones, nos propusimos desarrollar un robot que compartiera estas características.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/ebba0e6d-bba0-4371-9dd1-fb0637a04c00" alt="ROBIN" width="400"/>
