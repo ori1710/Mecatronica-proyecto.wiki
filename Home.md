@@ -69,8 +69,8 @@ A continuación tenemos las piezas que fueron diseñadas para este proyecto y qu
 
 * [Soporte del Sensor](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD/soporte-HC-SR04.FCStd)
 
-<div align="center">
-  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_soporte_sensor.png" alt="SOPORTE DEL SENSOR DE ULTRASONIDO" width="520"/>
+<div style="display: flex; justify-content: center; align-items: center;">
+  <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/imagen_soporte_sensor.png" alt="SOPORTE DEL SENSOR DE ULTRASONIDO" width="520" style="margin-right: 10px;"/>
   <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/DIBUJO%202D%20soporte-HC-SR04.png" alt="DIBUJO 2D soporte-HC-SR04" width="600"/>
 </div>
 
