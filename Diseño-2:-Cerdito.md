@@ -1,4 +1,4 @@
-<p align="center" width="80%">
+<p align="center" width="50%">
     <img width="100%" src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/Cerdito.jpg">
 </p>
 Para este segundo diseño nos hemos inspirado en el robot [Otto](https://es.ottodiy.com/), pero al ir haciendolo, como esta hecho a carton, se veia muy simple, asi que hemos ampliado el diseño y hemos hecho un cerdito, pudiendo asi disimular los componentes.
