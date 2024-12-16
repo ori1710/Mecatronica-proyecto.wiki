@@ -1,3 +1,6 @@
+Para este segundo diseño nos hemos inspirado en el robot [Otto](https://es.ottodiy.com/), pero al ir haciendolo, como esta hecho a carton, se veia muy simple, asi que hemos ampliado el diseño y hemos hecho un cerdito, pudiendo asi disimular los componentes.
+
+
 Mecánica:
 * [Cabeza](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/Cabeza.FCStd)
 * [Cuerpo](https://github.com/ori1710/Mecatronica-proyecto/blob/main/Ficheros%20FCSTD%20minecraft/Cuerpo.FCStd)
