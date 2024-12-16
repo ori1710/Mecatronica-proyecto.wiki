@@ -71,14 +71,14 @@ Uno de los problemas más recurrentes fue que las piezas del robot se rompían c
 </div>
 
 #### **2. Componentes que No Cabían**
-Otro problema significativo fue la falta de espacio interno para los componentes electrónicos y mecánicos. Durante la fase de diseño, subestimamos el tamaño real de algunos elementos, lo que resultó en que no encajaran correctamente dentro de la estructura del robot. Para solucionarlo, tendríamos que realizar ajustes en el diseño CAD, ampliando el espacio interno y reorganizando la distribución de los componentes.
+Otro problema significativo fue la falta de espacio interno para los componentes electrónicos y mecánicos. Durante la fase de diseño, utilizamos un servomotor generado en freecad que era más pequeño que el tamaño real, lo que resultó en que no encajaran correctamente dentro de la estructura del robot. Para solucionarlo, tendríamos que realizar ajustes en el diseño CAD, ampliando el espacio interno y reorganizando la distribución de los componentes.
 
 <div align="center">
   <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/im%C3%A1gen_problema_motores_espacio.jpg" alt="MOTORES ESPACIO" width="370"/>
 </div>
 
 #### **3. Desajustes en los Agujeros de Ensamblaje**
-Finalmente, enfrentamos problemas al intentar ensamblar las piezas utilizando tornillos, ya que los agujeros diseñados no encajaban con precisión entre las piezas. Esto dificultó el montaje y requeriría realizar modificaciones manuales, como perforar nuevamente algunos agujeros o ajustar las medidas de las piezas.
+Finalmente, enfrentamos problemas al intentar ensamblar las piezas utilizando tornillos, ya que los agujeros diseñados no encajaban con precisión entre las piezas, posiblemente por un fallo de la impresión en 3D. Esto dificultó el montaje y requeriría realizar modificaciones manuales, como perforar nuevamente algunos agujeros o ajustar las medidas de las piezas.
 
 <div align="center">
   <img src="https://github.com/ori1710/Mecatronica-proyecto/blob/main/Im%C3%A1genes/im%C3%A1gen_problema_agujeros.jpg" alt="AGUJEROS" width="370"/>
